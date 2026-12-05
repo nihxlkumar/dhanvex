@@ -1,0 +1,1439 @@
+{
+  "meta": {
+    "companyName": "Dhanvex Healthcare",
+    "catalogTitle": "Injectable Product Portfolio",
+    "financialYear": "FY 2026-27",
+    "coreFocus": "Injectables",
+    "totalProducts": 51,
+    "contact": {
+      "email": "dhanvexhealthcare@gmail.com",
+      "phone": "+91 98182 59467",
+      "location": "Gurugram, Haryana, India"
+    },
+    "dataCleaningNotes": [
+      "Corrected 'Clindamycinl' to 'Clindamycin'.",
+      "Corrected 'Vail' packing typo on Cefotaxime to 'Vial'.",
+      "Standardized '1.125' strength on Piperacillin + Tazobactam to '1.125 g'.",
+      "Standardized '500mg/1gm' on Aztreonam to '500 mg, 1 g'.",
+      "Normalized 'Ampoule/vial' casing to 'Ampoule / Vial'."
+    ]
+  },
+  "filters": {
+    "injectableCategories": [
+      {
+        "slug": "critical-care-injectables",
+        "name": "Critical Care Injectables",
+        "description": "ICU, emergency, hemodynamic, anticoagulant, and antidote formulations for hospitals and institutions.",
+        "productCount": 8
+      },
+      {
+        "slug": "antibiotic-injectables",
+        "name": "Antibiotic Injectables",
+        "description": "Broad-spectrum cephalosporins, carbapenems, beta-lactam combinations, and reserve anti-infectives.",
+        "productCount": 25
+      },
+      {
+        "slug": "general-injectables",
+        "name": "General Injectables",
+        "description": "Essential hospital injectables including PPIs, corticosteroids, analgesics, antiemetics, and vitamins.",
+        "productCount": 8
+      },
+      {
+        "slug": "specialty-injectables",
+        "name": "Specialty Injectables",
+        "description": "Targeted antifungals, antivirals, neuroprotectives, parenteral iron, and specialty care molecules.",
+        "productCount": 10
+      }
+    ],
+    "therapeuticSegments": [
+      {
+        "slug": "injectables",
+        "name": "Injectables",
+        "isCoreFocus": true,
+        "hasListedSkus": true
+      },
+      {
+        "slug": "critical-care",
+        "name": "Critical Care",
+        "isCoreFocus": false,
+        "hasListedSkus": true
+      },
+      {
+        "slug": "antibiotics",
+        "name": "Antibiotics",
+        "isCoreFocus": false,
+        "hasListedSkus": true
+      },
+      {
+        "slug": "general-medicine",
+        "name": "General Medicine",
+        "isCoreFocus": false,
+        "hasListedSkus": true
+      },
+      {
+        "slug": "gastro",
+        "name": "Gastro",
+        "isCoreFocus": false,
+        "hasListedSkus": true
+      },
+      {
+        "slug": "nutraceuticals",
+        "name": "Nutraceuticals",
+        "isCoreFocus": false,
+        "hasListedSkus": true
+      },
+      {
+        "slug": "gynecology",
+        "name": "Gynecology",
+        "isCoreFocus": false,
+        "hasListedSkus": false,
+        "note": "Available on B2B sourcing enquiry; related injectable iron/antihypertensive SKUs listed."
+      },
+      {
+        "slug": "dermatology",
+        "name": "Dermatology",
+        "isCoreFocus": false,
+        "hasListedSkus": false,
+        "note": "Available on B2B sourcing enquiry; Glutathione injectable listed."
+      }
+    ],
+    "packingTypes": [
+      "Vial",
+      "Ampoule",
+      "Prefilled Syringe",
+      "IV Bottle"
+    ]
+  },
+  "products": [
+    {
+      "id": "DHX-INJ-001",
+      "slug": "acetylcysteine",
+      "molecule": "Acetylcysteine",
+      "displayName": "Acetylcysteine (5 ml)",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "200 mg/ml"
+      ],
+      "strengthDisplay": "200 mg/ml (5 ml)",
+      "volume": "5 ml",
+      "packing": "Ampoule",
+      "packingTypes": [
+        "Ampoule"
+      ],
+      "injectableCategory": "Critical Care Injectables",
+      "injectableCategorySlug": "critical-care-injectables",
+      "therapeuticSegment": "Critical Care",
+      "therapeuticSegmentSlug": "critical-care",
+      "secondarySegments": [
+        "General Medicine"
+      ],
+      "therapeuticClass": "Mucolytic / Antidote",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Acetylcysteine (5 ml) (200 mg/ml (5 ml)) - Ampoule"
+    },
+    {
+      "id": "DHX-INJ-002",
+      "slug": "amikacin",
+      "molecule": "Amikacin",
+      "displayName": "Amikacin",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "100 mg",
+        "250 mg",
+        "500 mg"
+      ],
+      "strengthDisplay": "100 mg, 250 mg, 500 mg",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [],
+      "therapeuticClass": "Aminoglycoside Antibiotic",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Amikacin (100 mg, 250 mg, 500 mg) - Vial"
+    },
+    {
+      "id": "DHX-INJ-003",
+      "slug": "aztreonam",
+      "molecule": "Aztreonam",
+      "displayName": "Aztreonam",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "500 mg",
+        "1 g"
+      ],
+      "strengthDisplay": "500 mg, 1 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Monobactam Antibiotic",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Aztreonam (500 mg, 1 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-004",
+      "slug": "amiodarone",
+      "molecule": "Amiodarone",
+      "displayName": "Amiodarone",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "150 mg/3 ml"
+      ],
+      "strengthDisplay": "150 mg/3 ml",
+      "volume": null,
+      "packing": "Ampoule",
+      "packingTypes": [
+        "Ampoule"
+      ],
+      "injectableCategory": "Critical Care Injectables",
+      "injectableCategorySlug": "critical-care-injectables",
+      "therapeuticSegment": "Critical Care",
+      "therapeuticSegmentSlug": "critical-care",
+      "secondarySegments": [],
+      "therapeuticClass": "Antiarrhythmic",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Amiodarone (150 mg/3 ml) - Ampoule"
+    },
+    {
+      "id": "DHX-INJ-005",
+      "slug": "amphotericin-b",
+      "molecule": "Amphotericin B",
+      "displayName": "Amphotericin B",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "50 mg"
+      ],
+      "strengthDisplay": "50 mg",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Specialty Injectables",
+      "injectableCategorySlug": "specialty-injectables",
+      "therapeuticSegment": "Critical Care",
+      "therapeuticSegmentSlug": "critical-care",
+      "secondarySegments": [
+        "Antibiotics"
+      ],
+      "therapeuticClass": "Polyene Antifungal",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Amphotericin B (50 mg) - Vial"
+    },
+    {
+      "id": "DHX-INJ-006",
+      "slug": "anidulafungin",
+      "molecule": "Anidulafungin",
+      "displayName": "Anidulafungin",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "100 mg"
+      ],
+      "strengthDisplay": "100 mg",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Specialty Injectables",
+      "injectableCategorySlug": "specialty-injectables",
+      "therapeuticSegment": "Critical Care",
+      "therapeuticSegmentSlug": "critical-care",
+      "secondarySegments": [],
+      "therapeuticClass": "Echinocandin Antifungal",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Anidulafungin (100 mg) - Vial"
+    },
+    {
+      "id": "DHX-INJ-007",
+      "slug": "caspofungin",
+      "molecule": "Caspofungin",
+      "displayName": "Caspofungin",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "50 mg",
+        "70 mg"
+      ],
+      "strengthDisplay": "50 mg, 70 mg",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Specialty Injectables",
+      "injectableCategorySlug": "specialty-injectables",
+      "therapeuticSegment": "Critical Care",
+      "therapeuticSegmentSlug": "critical-care",
+      "secondarySegments": [],
+      "therapeuticClass": "Echinocandin Antifungal",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Caspofungin (50 mg, 70 mg) - Vial"
+    },
+    {
+      "id": "DHX-INJ-008",
+      "slug": "cefepime",
+      "molecule": "Cefepime",
+      "displayName": "Cefepime",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "500 mg",
+        "1 g",
+        "2 g"
+      ],
+      "strengthDisplay": "500 mg, 1 g, 2 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "4th Generation Cephalosporin",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Cefepime (500 mg, 1 g, 2 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-009",
+      "slug": "cefepime-plus-tazobactam",
+      "molecule": "Cefepime + Tazobactam",
+      "displayName": "Cefepime + Tazobactam",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "1.125 g",
+        "2.25 g"
+      ],
+      "strengthDisplay": "1.125 g, 2.25 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Cephalosporin + Beta-Lactamase Inhibitor",
+      "isCombination": true,
+      "enquirySubject": "B2B Enquiry: Cefepime + Tazobactam (1.125 g, 2.25 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-010",
+      "slug": "cefoperazone",
+      "molecule": "Cefoperazone",
+      "displayName": "Cefoperazone",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "500 mg",
+        "1 g"
+      ],
+      "strengthDisplay": "500 mg, 1 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [],
+      "therapeuticClass": "3rd Generation Cephalosporin",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Cefoperazone (500 mg, 1 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-011",
+      "slug": "cefoperazone-plus-sulbactam",
+      "molecule": "Cefoperazone + Sulbactam",
+      "displayName": "Cefoperazone + Sulbactam",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "1.5 g",
+        "3 g"
+      ],
+      "strengthDisplay": "1.5 g, 3 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Cephalosporin + Beta-Lactamase Inhibitor",
+      "isCombination": true,
+      "enquirySubject": "B2B Enquiry: Cefoperazone + Sulbactam (1.5 g, 3 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-012",
+      "slug": "cefotaxime",
+      "molecule": "Cefotaxime",
+      "displayName": "Cefotaxime",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "250 mg",
+        "500 mg",
+        "1 g"
+      ],
+      "strengthDisplay": "250 mg, 500 mg, 1 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [],
+      "therapeuticClass": "3rd Generation Cephalosporin",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Cefotaxime (250 mg, 500 mg, 1 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-013",
+      "slug": "cefpirome",
+      "molecule": "Cefpirome",
+      "displayName": "Cefpirome",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "1 g"
+      ],
+      "strengthDisplay": "1 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "4th Generation Cephalosporin",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Cefpirome (1 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-014",
+      "slug": "ceftriaxone",
+      "molecule": "Ceftriaxone",
+      "displayName": "Ceftriaxone",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "250 mg",
+        "500 mg",
+        "1 g"
+      ],
+      "strengthDisplay": "250 mg, 500 mg, 1 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [],
+      "therapeuticClass": "3rd Generation Cephalosporin",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Ceftriaxone (250 mg, 500 mg, 1 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-015",
+      "slug": "ceftriaxone-plus-sulbactam",
+      "molecule": "Ceftriaxone + Sulbactam",
+      "displayName": "Ceftriaxone + Sulbactam",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "750 mg",
+        "1.5 g"
+      ],
+      "strengthDisplay": "750 mg, 1.5 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [],
+      "therapeuticClass": "Cephalosporin + Beta-Lactamase Inhibitor",
+      "isCombination": true,
+      "enquirySubject": "B2B Enquiry: Ceftriaxone + Sulbactam (750 mg, 1.5 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-016",
+      "slug": "cefuroxime",
+      "molecule": "Cefuroxime",
+      "displayName": "Cefuroxime",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "250 mg",
+        "750 mg",
+        "1.5 g"
+      ],
+      "strengthDisplay": "250 mg, 750 mg, 1.5 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [],
+      "therapeuticClass": "2nd Generation Cephalosporin",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Cefuroxime (250 mg, 750 mg, 1.5 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-017",
+      "slug": "ceftazidime",
+      "molecule": "Ceftazidime",
+      "displayName": "Ceftazidime",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "1 g",
+        "2 g"
+      ],
+      "strengthDisplay": "1 g, 2 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "3rd Generation Cephalosporin",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Ceftazidime (1 g, 2 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-018",
+      "slug": "ceftazidime-plus-avibactam",
+      "molecule": "Ceftazidime + Avibactam",
+      "displayName": "Ceftazidime + Avibactam",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "2.5 g"
+      ],
+      "strengthDisplay": "2.5 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Cephalosporin + Beta-Lactamase Inhibitor",
+      "isCombination": true,
+      "enquirySubject": "B2B Enquiry: Ceftazidime + Avibactam (2.5 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-019",
+      "slug": "clindamycin",
+      "molecule": "Clindamycin",
+      "displayName": "Clindamycin",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "300 mg",
+        "600 mg"
+      ],
+      "strengthDisplay": "300 mg, 600 mg",
+      "volume": null,
+      "packing": "Ampoule / Vial",
+      "packingTypes": [
+        "Ampoule",
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [],
+      "therapeuticClass": "Lincosamide Antibiotic",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Clindamycin (300 mg, 600 mg) - Ampoule / Vial"
+    },
+    {
+      "id": "DHX-INJ-020",
+      "slug": "colistimethate-sodium",
+      "molecule": "Colistimethate Sodium",
+      "displayName": "Colistimethate Sodium",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "1 MIU",
+        "2 MIU",
+        "3 MIU",
+        "4.5 MIU"
+      ],
+      "strengthDisplay": "1 MIU, 2 MIU, 3 MIU, 4.5 MIU",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Polymyxin Antibiotic",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Colistimethate Sodium (1 MIU, 2 MIU, 3 MIU, 4.5 MIU) - Vial"
+    },
+    {
+      "id": "DHX-INJ-021",
+      "slug": "daptomycin",
+      "molecule": "Daptomycin",
+      "displayName": "Daptomycin",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "350 mg",
+        "500 mg"
+      ],
+      "strengthDisplay": "350 mg, 500 mg",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Cyclic Lipopeptide Antibiotic",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Daptomycin (350 mg, 500 mg) - Vial"
+    },
+    {
+      "id": "DHX-INJ-022",
+      "slug": "dexamethasone-sodium-phosphate",
+      "molecule": "Dexamethasone Sodium Phosphate",
+      "displayName": "Dexamethasone Sodium Phosphate",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "4 mg/ml",
+        "8 mg/2 ml"
+      ],
+      "strengthDisplay": "4 mg/ml, 8 mg/2 ml",
+      "volume": null,
+      "packing": "Ampoule",
+      "packingTypes": [
+        "Ampoule"
+      ],
+      "injectableCategory": "General Injectables",
+      "injectableCategorySlug": "general-injectables",
+      "therapeuticSegment": "General Medicine",
+      "therapeuticSegmentSlug": "general-medicine",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Corticosteroid",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Dexamethasone Sodium Phosphate (4 mg/ml, 8 mg/2 ml) - Ampoule"
+    },
+    {
+      "id": "DHX-INJ-023",
+      "slug": "diclofenac-sodium",
+      "molecule": "Diclofenac Sodium",
+      "displayName": "Diclofenac Sodium",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "75 mg/3 ml"
+      ],
+      "strengthDisplay": "75 mg/3 ml",
+      "volume": null,
+      "packing": "Ampoule",
+      "packingTypes": [
+        "Ampoule"
+      ],
+      "injectableCategory": "General Injectables",
+      "injectableCategorySlug": "general-injectables",
+      "therapeuticSegment": "General Medicine",
+      "therapeuticSegmentSlug": "general-medicine",
+      "secondarySegments": [],
+      "therapeuticClass": "NSAID / Analgesic",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Diclofenac Sodium (75 mg/3 ml) - Ampoule"
+    },
+    {
+      "id": "DHX-INJ-024",
+      "slug": "dobutamine",
+      "molecule": "Dobutamine",
+      "displayName": "Dobutamine",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "250 mg/20 ml"
+      ],
+      "strengthDisplay": "250 mg/20 ml",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Critical Care Injectables",
+      "injectableCategorySlug": "critical-care-injectables",
+      "therapeuticSegment": "Critical Care",
+      "therapeuticSegmentSlug": "critical-care",
+      "secondarySegments": [],
+      "therapeuticClass": "Inotrope / Sympathomimetic",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Dobutamine (250 mg/20 ml) - Vial"
+    },
+    {
+      "id": "DHX-INJ-025",
+      "slug": "dopamine",
+      "molecule": "Dopamine",
+      "displayName": "Dopamine",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "200 mg/5 ml"
+      ],
+      "strengthDisplay": "200 mg/5 ml",
+      "volume": null,
+      "packing": "Ampoule",
+      "packingTypes": [
+        "Ampoule"
+      ],
+      "injectableCategory": "Critical Care Injectables",
+      "injectableCategorySlug": "critical-care-injectables",
+      "therapeuticSegment": "Critical Care",
+      "therapeuticSegmentSlug": "critical-care",
+      "secondarySegments": [],
+      "therapeuticClass": "Vasopressor / Inotrope",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Dopamine (200 mg/5 ml) - Ampoule"
+    },
+    {
+      "id": "DHX-INJ-026",
+      "slug": "doripenem",
+      "molecule": "Doripenem",
+      "displayName": "Doripenem",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "500 mg"
+      ],
+      "strengthDisplay": "500 mg",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Carbapenem Antibiotic",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Doripenem (500 mg) - Vial"
+    },
+    {
+      "id": "DHX-INJ-027",
+      "slug": "doxycycline",
+      "molecule": "Doxycycline",
+      "displayName": "Doxycycline",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "100 mg"
+      ],
+      "strengthDisplay": "100 mg",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [],
+      "therapeuticClass": "Tetracycline Antibiotic",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Doxycycline (100 mg) - Vial"
+    },
+    {
+      "id": "DHX-INJ-028",
+      "slug": "edaravone",
+      "molecule": "Edaravone",
+      "displayName": "Edaravone",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "30 mg/20 ml"
+      ],
+      "strengthDisplay": "30 mg/20 ml",
+      "volume": null,
+      "packing": "Ampoule",
+      "packingTypes": [
+        "Ampoule"
+      ],
+      "injectableCategory": "Specialty Injectables",
+      "injectableCategorySlug": "specialty-injectables",
+      "therapeuticSegment": "Critical Care",
+      "therapeuticSegmentSlug": "critical-care",
+      "secondarySegments": [],
+      "therapeuticClass": "Neuroprotective / Free Radical Scavenger",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Edaravone (30 mg/20 ml) - Ampoule"
+    },
+    {
+      "id": "DHX-INJ-029",
+      "slug": "enoxaparin-sodium",
+      "molecule": "Enoxaparin Sodium",
+      "displayName": "Enoxaparin Sodium",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "20 mg",
+        "40 mg",
+        "60 mg",
+        "80 mg"
+      ],
+      "strengthDisplay": "20 mg, 40 mg, 60 mg, 80 mg",
+      "volume": null,
+      "packing": "Prefilled Syringe",
+      "packingTypes": [
+        "Prefilled Syringe"
+      ],
+      "injectableCategory": "Critical Care Injectables",
+      "injectableCategorySlug": "critical-care-injectables",
+      "therapeuticSegment": "Critical Care",
+      "therapeuticSegmentSlug": "critical-care",
+      "secondarySegments": [
+        "General Medicine"
+      ],
+      "therapeuticClass": "Low Molecular Weight Heparin (Anticoagulant)",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Enoxaparin Sodium (20 mg, 40 mg, 60 mg, 80 mg) - Prefilled Syringe"
+    },
+    {
+      "id": "DHX-INJ-030",
+      "slug": "ertapenem",
+      "molecule": "Ertapenem",
+      "displayName": "Ertapenem",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "1 g"
+      ],
+      "strengthDisplay": "1 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Carbapenem Antibiotic",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Ertapenem (1 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-031",
+      "slug": "esomeprazole-sodium",
+      "molecule": "Esomeprazole Sodium",
+      "displayName": "Esomeprazole Sodium",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "40 mg"
+      ],
+      "strengthDisplay": "40 mg",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "General Injectables",
+      "injectableCategorySlug": "general-injectables",
+      "therapeuticSegment": "Gastro",
+      "therapeuticSegmentSlug": "gastro",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Proton Pump Inhibitor (PPI)",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Esomeprazole Sodium (40 mg) - Vial"
+    },
+    {
+      "id": "DHX-INJ-032",
+      "slug": "ferric-carboxymaltose",
+      "molecule": "Ferric Carboxymaltose",
+      "displayName": "Ferric Carboxymaltose",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "500 mg/10 ml",
+        "1000 mg/20 ml"
+      ],
+      "strengthDisplay": "500 mg/10 ml, 1000 mg/20 ml",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Specialty Injectables",
+      "injectableCategorySlug": "specialty-injectables",
+      "therapeuticSegment": "General Medicine",
+      "therapeuticSegmentSlug": "general-medicine",
+      "secondarySegments": [
+        "Gynecology",
+        "Nutraceuticals"
+      ],
+      "therapeuticClass": "Parenteral Iron Replacement",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Ferric Carboxymaltose (500 mg/10 ml, 1000 mg/20 ml) - Vial"
+    },
+    {
+      "id": "DHX-INJ-033",
+      "slug": "ganciclovir-sodium",
+      "molecule": "Ganciclovir Sodium",
+      "displayName": "Ganciclovir Sodium",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "500 mg"
+      ],
+      "strengthDisplay": "500 mg",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Specialty Injectables",
+      "injectableCategorySlug": "specialty-injectables",
+      "therapeuticSegment": "Critical Care",
+      "therapeuticSegmentSlug": "critical-care",
+      "secondarySegments": [],
+      "therapeuticClass": "Antiviral",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Ganciclovir Sodium (500 mg) - Vial"
+    },
+    {
+      "id": "DHX-INJ-034",
+      "slug": "gentamicin",
+      "molecule": "Gentamicin",
+      "displayName": "Gentamicin",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "40 mg/ml",
+        "80 mg/2 ml"
+      ],
+      "strengthDisplay": "40 mg/ml, 80 mg/2 ml",
+      "volume": null,
+      "packing": "Ampoule",
+      "packingTypes": [
+        "Ampoule"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [],
+      "therapeuticClass": "Aminoglycoside Antibiotic",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Gentamicin (40 mg/ml, 80 mg/2 ml) - Ampoule"
+    },
+    {
+      "id": "DHX-INJ-035",
+      "slug": "glutathione",
+      "molecule": "Glutathione",
+      "displayName": "Glutathione",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "600 mg",
+        "1200 mg"
+      ],
+      "strengthDisplay": "600 mg, 1200 mg",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Specialty Injectables",
+      "injectableCategorySlug": "specialty-injectables",
+      "therapeuticSegment": "Nutraceuticals",
+      "therapeuticSegmentSlug": "nutraceuticals",
+      "secondarySegments": [
+        "Dermatology"
+      ],
+      "therapeuticClass": "Antioxidant",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Glutathione (600 mg, 1200 mg) - Vial"
+    },
+    {
+      "id": "DHX-INJ-036",
+      "slug": "heparin-sodium",
+      "molecule": "Heparin Sodium",
+      "displayName": "Heparin Sodium",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "5000 IU/ml",
+        "25000 IU/5 ml"
+      ],
+      "strengthDisplay": "5000 IU/ml, 25000 IU/5 ml",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Critical Care Injectables",
+      "injectableCategorySlug": "critical-care-injectables",
+      "therapeuticSegment": "Critical Care",
+      "therapeuticSegmentSlug": "critical-care",
+      "secondarySegments": [],
+      "therapeuticClass": "Anticoagulant",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Heparin Sodium (5000 IU/ml, 25000 IU/5 ml) - Vial"
+    },
+    {
+      "id": "DHX-INJ-037",
+      "slug": "hydrocortisone-sodium-succinate",
+      "molecule": "Hydrocortisone Sodium Succinate",
+      "displayName": "Hydrocortisone Sodium Succinate",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "100 mg",
+        "200 mg"
+      ],
+      "strengthDisplay": "100 mg, 200 mg",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "General Injectables",
+      "injectableCategorySlug": "general-injectables",
+      "therapeuticSegment": "Critical Care",
+      "therapeuticSegmentSlug": "critical-care",
+      "secondarySegments": [
+        "General Medicine"
+      ],
+      "therapeuticClass": "Corticosteroid",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Hydrocortisone Sodium Succinate (100 mg, 200 mg) - Vial"
+    },
+    {
+      "id": "DHX-INJ-038",
+      "slug": "imipenem-plus-cilastatin",
+      "molecule": "Imipenem + Cilastatin",
+      "displayName": "Imipenem + Cilastatin",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "500 mg + 500 mg"
+      ],
+      "strengthDisplay": "500 mg + 500 mg",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Carbapenem + Dehydropeptidase Inhibitor",
+      "isCombination": true,
+      "enquirySubject": "B2B Enquiry: Imipenem + Cilastatin (500 mg + 500 mg) - Vial"
+    },
+    {
+      "id": "DHX-INJ-039",
+      "slug": "iron-sucrose",
+      "molecule": "Iron Sucrose",
+      "displayName": "Iron Sucrose",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "100 mg/5 ml"
+      ],
+      "strengthDisplay": "100 mg/5 ml",
+      "volume": null,
+      "packing": "Ampoule / Vial",
+      "packingTypes": [
+        "Ampoule",
+        "Vial"
+      ],
+      "injectableCategory": "Specialty Injectables",
+      "injectableCategorySlug": "specialty-injectables",
+      "therapeuticSegment": "General Medicine",
+      "therapeuticSegmentSlug": "general-medicine",
+      "secondarySegments": [
+        "Gynecology",
+        "Nutraceuticals"
+      ],
+      "therapeuticClass": "Parenteral Iron Replacement",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Iron Sucrose (100 mg/5 ml) - Ampoule / Vial"
+    },
+    {
+      "id": "DHX-INJ-040",
+      "slug": "labetalol-hydrochloride",
+      "molecule": "Labetalol Hydrochloride",
+      "displayName": "Labetalol Hydrochloride",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "100 mg/20 ml"
+      ],
+      "strengthDisplay": "100 mg/20 ml",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Critical Care Injectables",
+      "injectableCategorySlug": "critical-care-injectables",
+      "therapeuticSegment": "Critical Care",
+      "therapeuticSegmentSlug": "critical-care",
+      "secondarySegments": [
+        "Gynecology"
+      ],
+      "therapeuticClass": "Alpha/Beta-Blocker (Antihypertensive)",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Labetalol Hydrochloride (100 mg/20 ml) - Vial"
+    },
+    {
+      "id": "DHX-INJ-041",
+      "slug": "levetiracetam",
+      "molecule": "Levetiracetam",
+      "displayName": "Levetiracetam",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "500 mg/5 ml"
+      ],
+      "strengthDisplay": "500 mg/5 ml",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Specialty Injectables",
+      "injectableCategorySlug": "specialty-injectables",
+      "therapeuticSegment": "Critical Care",
+      "therapeuticSegmentSlug": "critical-care",
+      "secondarySegments": [],
+      "therapeuticClass": "Antiepileptic / Anticonvulsant",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Levetiracetam (500 mg/5 ml) - Vial"
+    },
+    {
+      "id": "DHX-INJ-042",
+      "slug": "meropenem",
+      "molecule": "Meropenem",
+      "displayName": "Meropenem",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "500 mg",
+        "1 g",
+        "2 g"
+      ],
+      "strengthDisplay": "500 mg, 1 g, 2 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Carbapenem Antibiotic",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Meropenem (500 mg, 1 g, 2 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-043",
+      "slug": "meropenem-plus-sulbactam",
+      "molecule": "Meropenem + Sulbactam",
+      "displayName": "Meropenem + Sulbactam",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "1.5 g"
+      ],
+      "strengthDisplay": "1.5 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Carbapenem + Beta-Lactamase Inhibitor",
+      "isCombination": true,
+      "enquirySubject": "B2B Enquiry: Meropenem + Sulbactam (1.5 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-044",
+      "slug": "methylcobalamin",
+      "molecule": "Methylcobalamin",
+      "displayName": "Methylcobalamin",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "500 mcg",
+        "1500 mcg"
+      ],
+      "strengthDisplay": "500 mcg, 1500 mcg",
+      "volume": null,
+      "packing": "Ampoule",
+      "packingTypes": [
+        "Ampoule"
+      ],
+      "injectableCategory": "General Injectables",
+      "injectableCategorySlug": "general-injectables",
+      "therapeuticSegment": "Nutraceuticals",
+      "therapeuticSegmentSlug": "nutraceuticals",
+      "secondarySegments": [
+        "General Medicine"
+      ],
+      "therapeuticClass": "Vitamin B12 Supplement",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Methylcobalamin (500 mcg, 1500 mcg) - Ampoule"
+    },
+    {
+      "id": "DHX-INJ-045",
+      "slug": "noradrenaline",
+      "molecule": "Noradrenaline",
+      "displayName": "Noradrenaline",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "2 mg/2 ml",
+        "4 mg/4 ml"
+      ],
+      "strengthDisplay": "2 mg/2 ml, 4 mg/4 ml",
+      "volume": null,
+      "packing": "Ampoule",
+      "packingTypes": [
+        "Ampoule"
+      ],
+      "injectableCategory": "Critical Care Injectables",
+      "injectableCategorySlug": "critical-care-injectables",
+      "therapeuticSegment": "Critical Care",
+      "therapeuticSegmentSlug": "critical-care",
+      "secondarySegments": [],
+      "therapeuticClass": "Vasopressor",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Noradrenaline (2 mg/2 ml, 4 mg/4 ml) - Ampoule"
+    },
+    {
+      "id": "DHX-INJ-046",
+      "slug": "octreotide",
+      "molecule": "Octreotide",
+      "displayName": "Octreotide",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "50 mcg/ml",
+        "100 mcg/ml"
+      ],
+      "strengthDisplay": "50 mcg/ml, 100 mcg/ml",
+      "volume": null,
+      "packing": "Ampoule / Vial",
+      "packingTypes": [
+        "Ampoule",
+        "Vial"
+      ],
+      "injectableCategory": "Specialty Injectables",
+      "injectableCategorySlug": "specialty-injectables",
+      "therapeuticSegment": "Gastro",
+      "therapeuticSegmentSlug": "gastro",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Somatostatin Analogue",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Octreotide (50 mcg/ml, 100 mcg/ml) - Ampoule / Vial"
+    },
+    {
+      "id": "DHX-INJ-047",
+      "slug": "ondansetron",
+      "molecule": "Ondansetron",
+      "displayName": "Ondansetron",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "2 mg/ml",
+        "4 mg/2 ml"
+      ],
+      "strengthDisplay": "2 mg/ml, 4 mg/2 ml",
+      "volume": null,
+      "packing": "Ampoule",
+      "packingTypes": [
+        "Ampoule"
+      ],
+      "injectableCategory": "General Injectables",
+      "injectableCategorySlug": "general-injectables",
+      "therapeuticSegment": "Gastro",
+      "therapeuticSegmentSlug": "gastro",
+      "secondarySegments": [
+        "General Medicine"
+      ],
+      "therapeuticClass": "Antiemetic (5-HT3 Antagonist)",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Ondansetron (2 mg/ml, 4 mg/2 ml) - Ampoule"
+    },
+    {
+      "id": "DHX-INJ-048",
+      "slug": "pantoprazole-sodium",
+      "molecule": "Pantoprazole Sodium",
+      "displayName": "Pantoprazole Sodium",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "40 mg"
+      ],
+      "strengthDisplay": "40 mg",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "General Injectables",
+      "injectableCategorySlug": "general-injectables",
+      "therapeuticSegment": "Gastro",
+      "therapeuticSegmentSlug": "gastro",
+      "secondarySegments": [
+        "General Medicine"
+      ],
+      "therapeuticClass": "Proton Pump Inhibitor (PPI)",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Pantoprazole Sodium (40 mg) - Vial"
+    },
+    {
+      "id": "DHX-INJ-049",
+      "slug": "piperacillin-plus-tazobactam",
+      "molecule": "Piperacillin + Tazobactam",
+      "displayName": "Piperacillin + Tazobactam",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "1.125 g",
+        "2.25 g",
+        "4.5 g"
+      ],
+      "strengthDisplay": "1.125 g, 2.25 g, 4.5 g",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Beta-Lactam + Beta-Lactamase Inhibitor",
+      "isCombination": true,
+      "enquirySubject": "B2B Enquiry: Piperacillin + Tazobactam (1.125 g, 2.25 g, 4.5 g) - Vial"
+    },
+    {
+      "id": "DHX-INJ-050",
+      "slug": "polymyxin-b",
+      "molecule": "Polymyxin B",
+      "displayName": "Polymyxin B",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "5 lakh IU"
+      ],
+      "strengthDisplay": "5 lakh IU",
+      "volume": null,
+      "packing": "Vial",
+      "packingTypes": [
+        "Vial"
+      ],
+      "injectableCategory": "Antibiotic Injectables",
+      "injectableCategorySlug": "antibiotic-injectables",
+      "therapeuticSegment": "Antibiotics",
+      "therapeuticSegmentSlug": "antibiotics",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Polymyxin Antibiotic",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Polymyxin B (5 lakh IU) - Vial"
+    },
+    {
+      "id": "DHX-INJ-051",
+      "slug": "paracetamol-iv",
+      "molecule": "Paracetamol (IV)",
+      "displayName": "Paracetamol (IV)",
+      "dosageForm": "Injectable",
+      "strengths": [
+        "1 g/100 ml"
+      ],
+      "strengthDisplay": "1 g/100 ml",
+      "volume": null,
+      "packing": "IV Bottle",
+      "packingTypes": [
+        "IV Bottle"
+      ],
+      "injectableCategory": "General Injectables",
+      "injectableCategorySlug": "general-injectables",
+      "therapeuticSegment": "General Medicine",
+      "therapeuticSegmentSlug": "general-medicine",
+      "secondarySegments": [
+        "Critical Care"
+      ],
+      "therapeuticClass": "Analgesic / Antipyretic",
+      "isCombination": false,
+      "enquirySubject": "B2B Enquiry: Paracetamol (IV) (1 g/100 ml) - IV Bottle"
+    }
+  ]
+}
