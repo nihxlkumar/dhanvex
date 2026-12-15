@@ -25,7 +25,7 @@
   height:47rem;
   opacity:1;
   pointer-events:none;
-  background-image:url(/dbc/dbc-pattern.svg);
+  background-image:url(/icons/bg-pattern.svg);
   background-size:contain;
   background-repeat:no-repeat;
   background-position:center;
@@ -55,20 +55,6 @@
   background:var(--color-white);
   overflow:hidden;
   box-shadow:var(--luxury-shadow)
-}
-
-.why-we-exist-section__pattern-overlay.svelte-lwq7b9 {
-  position:absolute;
-  left:-6.25rem;
-  top:4.25rem;
-  width:15.5rem;
-  height:17.125rem;
-  opacity:.5;
-  pointer-events:none;
-  background-image:url(/dbc/dbc-pattern.svg);
-  background-size:contain;
-  background-repeat:no-repeat;
-  background-position:center
 }
 
 .why-we-exist-section__image-bottom.svelte-lwq7b9 {
@@ -583,27 +569,11 @@
   background:var(--color-white);
   overflow:hidden;
   box-shadow:var(--luxury-shadow);
-  background-image:var(--current-image, url(/dbc/983ac6a6-cf26-4c2a-acf6-b6670b2ce003-image_container_14-optimized.webp));
+  background-image:var(--current-image, url(/images/QualityProducts.png));
   background-size:cover;
   background-position:center;
   background-repeat:no-repeat;
   transition:background-image .6s ease-in-out
-}
-
-.approach-section__pattern-overlay.svelte-8aru35 {
-  position:absolute;
-  right:-6.25rem;
-  top:2rem;
-  width:15.5rem;
-  height:17.125rem;
-  opacity:.5;
-  pointer-events:none;
-  background-image:url(/dbc/dbc-pattern.svg);
-  background-size:contain;
-  background-repeat:no-repeat;
-  background-position:center;
-  transform:scaleX(-1);
-  z-index:1
 }
 
 @media (max-width: 85rem) {
@@ -703,9 +673,6 @@
   }
   .approach-section__pillars.svelte-8aru35 {
     gap:1.5rem
-  }
-  .approach-section__pattern-overlay.svelte-8aru35 {
-    display:none
   }
 }
 

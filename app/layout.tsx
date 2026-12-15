@@ -158,16 +158,14 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap"
           rel="stylesheet"
         />
-        <link href="/dbc/base.css" rel="stylesheet" />
-        <link href="/dbc/header-navigation.css" rel="stylesheet" />
-        <link href="/dbc/button.css" rel="stylesheet" />
-        <link href="/dbc/section-header.css" rel="stylesheet" />
-        <link href="/dbc/footer-cta.css" rel="stylesheet" />
-        <link href="/dbc/hero-section.css" rel="stylesheet" />
-        <link href="/dbc/article-card.css" rel="stylesheet" />
-        <link href="/dbc/carousel-navigation.css" rel="stylesheet" />
-        <link href="/dbc/home-page.css" rel="stylesheet" />
-        <link href="/dbc/loading.css" rel="stylesheet" />
+        <link href="/styles/base.css" rel="stylesheet" />
+        <link href="/styles/header-navigation.css" rel="stylesheet" />
+        <link href="/styles/button.css" rel="stylesheet" />
+        <link href="/styles/section-header.css" rel="stylesheet" />
+        <link href="/styles/footer-cta.css" rel="stylesheet" />
+        <link href="/styles/hero-section.css" rel="stylesheet" />
+        <link href="/styles/home-page.css" rel="stylesheet" />
+        <link href="/styles/hero-scroll.css" rel="stylesheet" />
       </head>
       <body>
         <script
