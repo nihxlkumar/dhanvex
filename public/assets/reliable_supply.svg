@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="w-16 h-16 text-green-600" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Transport truck & Motion arcs -->
+  <path d="M10 40 H18" stroke="#0B3C6D" stroke-width="2.5"/>
+  <path d="M8 50 H14" stroke="#0B3C6D" stroke-dasharray="3 3"/>
+  <!-- Truck Body -->
+  <rect x="22" y="32" width="44" height="32" rx="2" stroke="#0B3C6D" stroke-width="2.5"/>
+  <!-- Cab -->
+  <path d="M66 40 H76 L86 51 V64 H66 Z" stroke="#0B3C6D" stroke-width="2.5" fill="#F4F8FC"/>
+  <!-- Wheels -->
+  <circle cx="36" cy="70" r="7" stroke="#2E8B2D" stroke-width="2" fill="#FFFFFF"/>
+  <circle cx="36" cy="70" r="2.5" fill="#2E8B2D"/>
+  <circle cx="72" cy="70" r="7" stroke="#2E8B2D" stroke-width="2" fill="#FFFFFF"/>
+  <circle cx="72" cy="70" r="2.5" fill="#2E8B2D"/>
+  <!-- Cross on Cargo Box -->
+  <path d="M44 42 H44 M40 46 H48 M44 42 V50" stroke="#2E8B2D" stroke-width="3"/>
+  <!-- Route Arrow overlay -->
+  <path d="M40 22 C65 18 85 30 88 44" stroke="#2E8B2D" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+</svg>

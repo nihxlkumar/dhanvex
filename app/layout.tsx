@@ -118,8 +118,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/images/logo.jpeg",
-        width: 1024,
-        height: 1024,
+        width: 694,
+        height: 652,
         alt: "Dhanvex Healthcare — Trusted Pharmaceutical Supply Partner",
       },
     ],

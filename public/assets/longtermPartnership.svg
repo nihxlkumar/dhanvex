@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" role="img" aria-label="Long-Term Partnerships">
+  
+  <!-- <circle cx="256" cy="256" r="224" fill="#F0F5FB" /> -->
+
+  
+  <g id="sprout">
+    
+    <path d="M253 226 C252 210 255 198 262 186" stroke="#30882E" stroke-width="7" stroke-linecap="round" />
+    
+    <path d="M251 208 C236 206 218 194 214 174 C232 175 248 186 253 204 Z" fill="#30882E" />
+    <path d="M249 204 C240 194 230 186 221 180" stroke="#F0F5FB" stroke-width="2.5" stroke-linecap="round" />
+    
+    <path d="M257 200 C258 174 272 154 295 146 C295 172 282 194 260 202 Z" fill="#30882E" />
+    <path d="M261 196 C270 182 280 169 289 156" stroke="#F0F5FB" stroke-width="2.5" stroke-linecap="round" />
+  </g>
+
+  
+  <g id="left-sleeve">
+    <path d="M70 174 L160 202 L130 298 L56 275 Q50 225 70 174 Z" fill="#0C3C6A" />
+    <polygon points="166,208 182,213 153,303 137,298" fill="#F0F5FB" stroke="#0C3C6A" stroke-width="7" stroke-linejoin="round" />
+    
+    <path d="M158 290 L180 304" stroke="#0C3C6A" stroke-width="7" stroke-linecap="round" />
+  </g>
+
+  
+  <g id="right-sleeve">
+    <path d="M442 174 L352 202 L382 298 L456 275 Q462 225 442 174 Z" fill="#30882E" />
+    <polygon points="346,208 330,213 359,303 375,298" fill="#F0F5FB" stroke="#30882E" stroke-width="7" stroke-linejoin="round" />
+    
+    <path d="M354 290 L330 305" stroke="#30882E" stroke-width="7" stroke-linecap="round" />
+  </g>
+
+  
+  <g id="navy-fingers" stroke="#0C3C6A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M308 286 L330 306 C337 314 335 327 324 331 C319 333 314 332 310 329
+         L284 304 M320 331 C321 342 312 350 301 348 C297 347 293 345 290 342
+         L268 320 M301 348 C298 358 287 363 277 358 L254 336
+         M279 358 C272 367 259 367 251 359 L240 348" fill="none" />
+  </g>
+
+  
+  <g id="green-fingers" fill="#F0F5FB" stroke="#30882E" stroke-width="7.5">
+    <rect x="176" y="299" width="20" height="30" rx="10" transform="rotate(38 186 314)" />
+    <rect x="190" y="311" width="20" height="30" rx="10" transform="rotate(38 200 326)" />
+    <rect x="205" y="322" width="20" height="30" rx="10" transform="rotate(38 215 337)" />
+    <rect x="221" y="332" width="20" height="30" rx="10" transform="rotate(38 231 347)" />
+  </g>
+
+  
+  <g id="infinity-clasp" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    
+    <path d="M236 226 C214 217 183 227 181 254 C179 278 205 290 230 280" stroke="#30882E" stroke-width="7" />
+    
+    <path d="M268 258 L288 275 C304 287 323 277 323 258 C323 239 302 230 284 241" stroke="#30882E" stroke-width="7" />
+
+    
+    <path d="M180 250 C176 285 214 301 241 280 C255 269 264 244 280 232 C304 214 336 232 332 262 C328 286 304 294 284 284" stroke="#F0F5FB" stroke-width="14" />
+    
+    <path d="M180 250 C176 285 214 301 241 280 C255 269 264 244 280 232 C304 214 336 232 332 262 C328 286 304 294 284 284" stroke="#0C3C6A" stroke-width="8" />
+
+    
+    <path d="M276 221 C258 219 239 227 225 244 L217 257 C213 265 222 274 232 268 L248 255" stroke="#F0F5FB" stroke-width="13" />
+    <path d="M276 221 C258 219 239 227 225 244 L217 257 C213 265 222 274 232 268 L248 255" stroke="#30882E" stroke-width="7.5" />
+  </g>
+</svg>

@@ -569,7 +569,7 @@
   background:var(--color-white);
   overflow:hidden;
   box-shadow:var(--luxury-shadow);
-  background-image:var(--current-image, url(/images/QualityProducts.png));
+  background-image:var(--current-image, url(/images/all_products.webp));
   background-size:cover;
   background-position:center;
   background-repeat:no-repeat;

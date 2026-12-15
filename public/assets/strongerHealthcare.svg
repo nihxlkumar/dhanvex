@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" role="img" aria-label="Stronger Healthcare Together">
+  
+  <!-- <circle cx="256" cy="256" r="224" fill="#F0F5FB" /> -->
+
+  
+  <g id="medical-heart">
+    
+    <path d="M256 146 C236 110 174 114 170 162 C166 206 214 244 256 272 C298 244 346 206 342 162 C338 114 276 110 256 146 Z" fill="#FFFFFF" />
+    
+    <path d="M256 146 C236 110 174 114 170 162 C166 206 214 244 256 272" stroke="#0C3C6A" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <path d="M256 146 C276 110 338 114 342 162 C346 206 298 244 256 272" stroke="#30882E" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <g id="medical-cross" fill="#30882E">
+      <rect x="247" y="164" width="18" height="56" rx="4" />
+      <rect x="228" y="183" width="56" height="18" rx="4" />
+    </g>
+  </g>
+
+  
+  <g id="left-figure" fill="#0C3C6A">
+    <circle cx="172" cy="282" r="24" />
+    <path d="M128 166 C106 224 118 298 162 326 C190 342 222 336 248 320 C254 330 254 344 246 354 C224 368 218 386 216 404 C214 416 198 414 180 408 C144 396 116 372 100 340 C72 284 80 206 118 162 C123 156 131 159 128 166 Z" />
+  </g>
+
+  
+  <g id="right-figure" fill="#30882E">
+    <circle cx="340" cy="282" r="24" />
+    <path d="M384 166 C406 224 394 298 350 326 C322 342 290 336 264 320 C258 330 258 344 266 354 C288 368 294 386 296 404 C298 416 314 414 332 408 C368 396 396 372 412 340 C440 284 432 206 394 162 C389 156 381 159 384 166 Z" />
+  </g>
+</svg>

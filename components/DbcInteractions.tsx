@@ -2,10 +2,10 @@
 import { useEffect } from "react";
 
 const APPROACH_IMAGES = [
-  "/images/QualityProducts.png",
-  "/images/ReliableSupply.png",
-  "/images/StrongerHealthcare.png",
-  "/images/Long-TermPartnerships.png",
+  "/images/all_products.webp",
+  "/images/ReliableSupply.webp",
+  "/images/StrongerHealthcare.webp",
+  "/images/Long-TermPartnerships.webp",
 ];
 
 /**

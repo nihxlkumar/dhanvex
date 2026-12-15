@@ -88,8 +88,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/images/logo.jpeg",
-        width: 1024,
-        height: 1024,
+        width: 694,
+        height: 652,
         alt: "Dhanvex Healthcare Product Portfolio",
       },
     ],
@@ -116,7 +116,7 @@ export default function ProductsPage() {
         className="relative overflow-hidden bg-[#061E3C] text-white min-h-[100dvh] flex items-center justify-center pt-32 pb-20"
       >
         <img
-          src="/images/product_closeup.png"
+          src="/images/all_products.webp"
           alt="Dhanvex Healthcare Pharmaceutical Product Portfolio"
           className="absolute inset-0 w-full h-full object-cover"
         />
