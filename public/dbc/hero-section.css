@@ -287,18 +287,21 @@
 }
 
 .hero-section__avatars.svelte-xoiyep {
-  display:flex;
+  display:grid;
+  grid-template-columns:repeat(3,2.7rem);
+  gap:.375rem;
   align-items:center;
-  padding-left:.5rem;
-  padding-right:0
+  padding-left:.75rem;
+  padding-right:0;
+  flex-shrink:0
 }
 
 .hero-section__avatar.svelte-xoiyep {
-  width:3rem;
-  height:3rem;
+  width:2.7rem;
+  height:2.7rem;
   border-radius:50%;
   border:1px solid var(--color-ivory);
-  margin-left:-.75rem;
+  margin-left:0;
   object-fit:cover;
   object-position:center;
   position:relative;
@@ -309,10 +312,13 @@
   display:inline-flex;
   align-items:center;
   justify-content:center;
+  width:2.7rem;
+  height:2.7rem;
+  margin-left:0;
   background:rgba(6,30,60,.88);
   border:1px solid rgba(86,217,104,.55);
   color:#56D968;
-  font-size:.6875rem;
+  font-size:.65rem;
   font-weight:700;
   letter-spacing:.02em
 }

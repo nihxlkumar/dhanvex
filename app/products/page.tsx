@@ -2,6 +2,52 @@ import { Suspense } from "react";
 import type { Metadata } from "next";
 import InjectableCatalog, { type InjectableProduct } from "@/components/InjectableCatalog";
 import catalog from "@/dhanvex_product_catalog.json";
+import { SITE_URL, SITE_INFO } from "@/lib/site";
+
+const productsJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Home",
+          item: SITE_URL,
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Products",
+          item: `${SITE_URL}/products`,
+        },
+      ],
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": `${SITE_URL}/products#webpage`,
+      url: `${SITE_URL}/products`,
+      name: `Pharmaceutical Product Catalog & Therapeutic Segments | ${SITE_INFO.name}`,
+      description:
+        "Browse Dhanvex Healthcare's pharmaceutical catalog covering Tablets, Capsules, Vials, Ampoules, Prefilled Syringes, and IV Bottles across 8 therapeutic segments.",
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      about: { "@id": `${SITE_URL}/#organization` },
+      inLanguage: "en-IN",
+    },
+    {
+      "@type": "ItemList",
+      name: "Dhanvex Healthcare Therapeutic Segments",
+      numberOfItems: catalog.filters.therapeuticSegments.length,
+      itemListElement: catalog.filters.therapeuticSegments.map((segment, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: segment.name,
+        url: `${SITE_URL}/products?segment=${segment.slug}`,
+      })),
+    },
+  ],
+};
 
 const CATALOG_PRODUCTS: InjectableProduct[] = catalog.products.map((p) => ({
   molecule: p.displayName,
@@ -15,10 +61,46 @@ const CATALOG_PRODUCTS: InjectableProduct[] = catalog.products.map((p) => ({
 }));
 
 export const metadata: Metadata = {
-  title: "Our Products – Injectable Range & Therapeutic Segments",
+  title: "Pharmaceutical Product Catalog",
   description:
-    "Browse Dhanvex Healthcare's 51+ injectable molecules (Vials, Ampoules, Prefilled Syringes, IV Bottles) and 8 pharmaceutical segments across India.",
-  alternates: { canonical: "https://www.dhanvexhealthcare.com/products" },
+    "Explore Dhanvex Healthcare's B2B catalog: Tablets, Capsules, Vials, Ampoules, PFS & IV Bottles across Critical Care, Antibiotics, Gastro, Derma & more.",
+  keywords: [
+    "Dhanvex Healthcare product catalog",
+    "injectable molecules India",
+    "tablets capsules supplier",
+    "critical care injectables",
+    "antibiotic injectables B2B",
+    "general medicine wholesale",
+    "gastro pharmaceuticals",
+    "nutraceuticals distributor",
+    "gynecology medicines",
+    "dermatology products India",
+  ],
+  alternates: { canonical: "/products" },
+  openGraph: {
+    title: "Pharmaceutical Product Catalog | Dhanvex Healthcare",
+    description:
+      "Search and enquire across Dhanvex Healthcare's multi-segment pharmaceutical range — Tablets, Capsules, Vials, Ampoules, Prefilled Syringes & IV Bottles.",
+    url: "/products",
+    siteName: SITE_INFO.name,
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: "/images/logo.jpeg",
+        width: 1024,
+        height: 1024,
+        alt: "Dhanvex Healthcare Product Portfolio",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Pharmaceutical Product Catalog | Dhanvex Healthcare",
+    description:
+      "Browse B2B pharmaceutical formulations across Critical Care, Antibiotics, General Medicine, Gastro, Injectables, Nutraceuticals, Gynecology & Derma.",
+    images: ["/images/logo.jpeg"],
+  },
 };
 
 // Complete 51-molecule Injectable Range from Dhanvex Healthcare FY 2026-27 PDF Portfolio
@@ -90,6 +172,10 @@ const SEGMENTS = [
 export default function ProductsPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productsJsonLd) }}
+      />
       {/* Hero with Full-Page Product Closeup Backdrop */}
       <section
         id="products-hero"
@@ -97,7 +183,7 @@ export default function ProductsPage() {
       >
         <img
           src="/images/product_closeup.png"
-          alt="Dhanvex Injectable Portfolio"
+          alt="Dhanvex Healthcare Pharmaceutical Product Portfolio"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div
@@ -124,7 +210,7 @@ export default function ProductsPage() {
               letterSpacing: "-0.0325rem",
             }}
           >
-            51 sterile injectable molecules across{" "}
+            Some injectable molecules across{" "}
             <span className="text-[#56D968] font-semibold">Vials, Ampoules, Prefilled Syringes &amp; IV Bottles</span>
           </p>
         </div>
@@ -154,7 +240,7 @@ export default function ProductsPage() {
                 letterSpacing: "-0.025rem",
               }}
             >
-              Search, filter, and shortlist from all <strong className="text-gradient">51 injectable formulations</strong>. Add multiple molecules to your Quote List for instant bulk pricing or institutional sourcing enquiries.
+              Search, filter, and shortlist from all <strong className="text-gradient">injectable formulations</strong>. Add multiple molecules to your Quote List for instant bulk pricing or institutional sourcing enquiries.
             </p>
           </div>
 

@@ -275,5 +275,5 @@ Before taking the website live, collect the following missing details from Dhanv
 * [ ] **Verify Labetalol Hydrochloride Strength:** Confirm it is `100 mg/20 ml` (the source PDF had a formatting typo).
 * [ ] **Non-Injectable Product Lists:** Ask if they have product sheets for Oral/General Medicine, Gastro, Gynecology, Dermatology, and Nutraceuticals, or if those segments should remain "Enquiry-based" for now.
 * [ ] **High-Resolution Vector Logo:** Request the transparent PNG or SVG version of the logo.
-* [ ] **Domain Name & Official Email:** Confirm their domain (e.g., `dhanvexhealthcare.com`) and whether they will set up a professional domain email (e.g., `info@dhanvexhealthcare.com`) alongside `dhanvexhealthcare@gmail.com`.
+* [ ] **Domain Name & Official Email:** Confirm their domain (e.g., `dhanvexhealthcare.in`) and whether they will set up a professional domain email (e.g., `info@dhanvexhealthcare.in`) alongside `dhanvexhealthcare@gmail.com`.
 * [ ] **Social Media Links:** LinkedIn, IndiaMART profile, TradeIndia profile, Facebook, or Instagram links for the footer.

@@ -2163,6 +2163,13 @@
   color:#fff
 }
 
+.dv-product-marquee-icon img {
+  width:1.45rem;
+  height:1.45rem;
+  object-fit:contain;
+  filter:brightness(0) invert(1)
+}
+
 .dv-product-marquee-icon--navy {
   background:linear-gradient(135deg,#0A3668,#16559c);
   box-shadow:0 4px 14px rgba(22,85,156,.35)
