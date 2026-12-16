@@ -1,5 +1,5 @@
 "use client";
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef, useCallback } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 
@@ -14,18 +14,35 @@ const NAV_ITEMS = [
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
-  const [hidden, setHidden] = useState(false);
-  const [mobileOpen, setMobileOpen] = useState(false);
+  const [hiddenPath, setHiddenPath] = useState<string | null>(null);
+  const [mobileOpenPath, setMobileOpenPath] = useState<string | null>(null);
   const lastScrollY = useRef(0);
   const downScrollAccum = useRef(0);
   const pathname = usePathname();
   const router = useRouter();
 
+  const hidden = hiddenPath === pathname;
+  const mobileOpen = mobileOpenPath === pathname;
+
+  const setHidden = useCallback(
+    (next: boolean) => setHiddenPath(next ? pathname : null),
+    [pathname]
+  );
+
+  const setMobileOpen = useCallback(
+    (next: boolean | ((prev: boolean) => boolean)) => {
+      setMobileOpenPath((prev) => {
+        const isOpen = prev === pathname;
+        const resolved = typeof next === "function" ? next(isOpen) : next;
+        return resolved ? pathname : null;
+      });
+    },
+    [pathname]
+  );
+
   useEffect(() => {
     lastScrollY.current = window.scrollY;
     downScrollAccum.current = 0;
-    setHidden(false);
-    setMobileOpen(false);
 
     const hash = window.location.hash?.slice(1);
     if (hash) {
@@ -133,7 +150,7 @@ export default function Navbar() {
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
-  }, [mobileOpen]);
+  }, [mobileOpen, setHidden]);
 
   return (
     <header

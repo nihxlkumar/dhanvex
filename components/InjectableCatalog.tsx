@@ -1,5 +1,5 @@
 "use client";
-import { useState, useMemo, useEffect } from "react";
+import { useState, useMemo } from "react";
 import Link from "next/link";
 import { useSearchParams, useRouter } from "next/navigation";
 
@@ -54,13 +54,8 @@ export default function InjectableCatalog({
   const [query, setQuery] = useState("");
   const [packingFilter, setPackingFilter] = useState("All Packing");
   const [viewMode, setViewMode] = useState<"table" | "cards">("table");
-  const [categoryFilter, setCategoryFilter] = useState<string>(searchParams.get("category") ?? "");
-  const [segmentFilter, setSegmentFilter] = useState<string>(searchParams.get("segment") ?? "");
-
-  useEffect(() => {
-    setCategoryFilter(searchParams.get("category") ?? "");
-    setSegmentFilter(searchParams.get("segment") ?? "");
-  }, [searchParams]);
+  const categoryFilter = searchParams.get("category") ?? "";
+  const segmentFilter = searchParams.get("segment") ?? "";
 
   const updateUrlFilters = (nextCategory: string, nextSegment: string) => {
     const params = new URLSearchParams();
@@ -143,8 +138,6 @@ export default function InjectableCatalog({
         <div className="flex flex-wrap items-center gap-2.5">
           <button
             onClick={() => {
-              setCategoryFilter("");
-              setSegmentFilter("");
               setPackingFilter("All Packing");
               updateUrlFilters("", "");
             }}
@@ -173,8 +166,6 @@ export default function InjectableCatalog({
                 key={cat.slug}
                 onClick={() => {
                   const next = active ? "" : cat.slug;
-                  setCategoryFilter(next);
-                  setSegmentFilter("");
                   setPackingFilter("All Packing");
                   updateUrlFilters(next, "");
                 }}
@@ -199,7 +190,6 @@ export default function InjectableCatalog({
           {activeSegmentObj && (
             <button
               onClick={() => {
-                setSegmentFilter("");
                 updateUrlFilters(categoryFilter, "");
               }}
               className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-sm font-bold bg-[#2E8B3C] text-white cursor-pointer"

@@ -18,6 +18,13 @@ export default function DbcInteractions() {
   useEffect(() => {
     const cleanups: Array<() => void> = [];
 
+    // Ensure hero background video plays reliably after client-side route navigation
+    const heroVideo = document.querySelector(".hero-section__video") as HTMLVideoElement | null;
+    if (heroVideo) {
+      heroVideo.muted = true;
+      heroVideo.play().catch(() => {});
+    }
+
     // 1. Hero scroll-collapse effect (matches De Becker Code GSAP ScrollTrigger)
     const heroSection = document.querySelector(
       ".hero-scroll-wrapper .hero-section"
